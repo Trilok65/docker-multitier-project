@@ -1,0 +1,22 @@
+# Vagrant
+.vagrant/
+
+# Environment variables and secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Logs
+*.log
+
+# Dependencies
+node_modules/
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+
+# IDE
+.vscode/
